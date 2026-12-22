@@ -1,0 +1,15 @@
+Centro Clínico Mais Brasília
+
+index.html        página
+css/style.css     cores, fontes e layout
+js/script.js      horário e formulário do WhatsApp
+assets/img/       logo, logo branca e símbolo
+
+Para ver: extraia o ZIP e abra index.html (com internet).
+Para publicar: envie o conteúdo da pasta para a raiz da hospedagem.
+As fotos (Unsplash) e as fontes (Google Fonts) carregam pela internet.
+
+Antes de publicar:
+- preencher no rodapé o responsável técnico e o CRO-DF
+- confirmar tratamentos e etapas do atendimento
+- conferir as fotos e obter autorização para os depoimentos
